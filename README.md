@@ -50,10 +50,10 @@
 
 ---
 
-**<div align="center">
+<div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:FFE58A,50:FFF1B8,100:FFF9E8&height=120&se0:063B2A,45:087A45,100:39D98Action=footer"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:39D98A,50:087A45,100:063B2A&height=120&section=footer"
     width="100%"
     alt="Footer"
   />
-</div>**
+</div>
