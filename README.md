@@ -10,7 +10,7 @@
 </p>
 
 <img
-  src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=900&size=49&duration=3200&pause=1400&color=FF3333%2C58A6FF&center=true&vCenter=true&repeat=true&width=1000&height=75&lines=MEPHISTO+%7C+SECURITY+RESEARCHER;REVALDADAFFA+%7C+SECURITY+ENGINEER"
+  src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=700&size=49&duration=3200&pause=1400&color=FF3333%2C58A6FF&center=true&vCenter=true&repeat=true&width=1000&height=75&lines=MEPHISTO+%7C+SECURITY+RESEARCHER;REVALDADAFFA+%7C+SECURITY+ENGINEER"
   alt="Mephisto - Security Researcher / Revaldadaffa - Security Engineer"
 />
 </div>
