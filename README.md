@@ -5,9 +5,9 @@
 />
 
 <p align="center">
-  <img src="https://img.shields.io/badge/UID-YOUR_UID-0B4F9C?style=for-the-badge&logo=linux&logoColor=white" />
-  <img src="https://img.shields.io/badge/GID-YOUR_GID-0B4F9C?style=for-the-badge&logo=linux&logoColor=white" />
-  <img src="https://img.shields.io/badge/GROUPS-YOUR_GROUPS-0B4F9C?style=for-the-badge&logo=linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/UID-1000-0B4F9C?style=for-the-badge&logo=linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/GID-1000-0B4F9C?style=for-the-badge&logo=linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/GROUPS-sudo%2Cadm-0B4F9C?style=for-the-badge&logo=linux&logoColor=white" />
 </p>
 
 <img
