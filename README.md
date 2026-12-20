@@ -10,7 +10,7 @@
 </p>
 
 <img
-  src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=700&size=46&duration=3200&pause=1400&color=FF3333%2C58A6FF&center=true&vCenter=true&repeat=true&width=1000&height=75&lines=MEPHISTO+%7C+SECURITY+RESEARCHER;REVALDADAFFA+%7C+SECURITY+ENGINEER"
+  src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=700&size=40&duration=3200&pause=1400&color=FF3333%2C58A6FF&center=true&vCenter=true&repeat=true&width=1000&height=75&lines=MEPHISTO+%7C+SECURITY+RESEARCHER;REVALDADAFFA+%7C+SECURITY+ENGINEER"
   alt="Mephisto - Security Researcher / Revaldadaffa - Security Engineer"
 />
 </div>
@@ -47,7 +47,7 @@
 
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:00A6FB,50:0B4F9C,100:071A35&height=120&section=footer&text=RESEARCH%20ENGINEER%20DEFEND&fontSize=20&fontColor=FFFFFF&fontAlignY=65"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:00A6FB,50:0B4F9C,100:071A35&height=120&section=footer&text=RESEARCH%20ENGINEER%20DEFEND&fontSize=50&fontColor=FFFFFF&fontAlignY=65"
     width="100%"
     alt="Research | Engineer | Defend"
   />
