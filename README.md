@@ -7,19 +7,20 @@
 
 ---
 
-### Focus
+## Focus Areas
 
-Web Application Security · Security Monitoring · Linux Security
+- Web Application Security
+- Security Monitoring & Detection
+- Linux Security & Hardening
+- Threat Intelligence & IOC Analysis
 
-### Technical Stack
+## Technical Stack
 
-| Area | Technologies |
+| Domain | Tools |
 |---|---|
 | Security Research | Burp Suite, Linux |
-| Security Monitoring | Wazuh, Sysmon |
-| Linux Security | UFW, AIDE |
-| Threat Intelligence | VirusTotal |
-| Programming & Version Control | Python, Git |
+| Blue Team & Security Engineering | Wazuh, Sysmon, UFW, AIDE |
+| Development | Python, Git |
 
 <p align="center">
   <sub>Responsible security research · Authorized testing only</sub>
