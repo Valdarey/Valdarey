@@ -19,13 +19,18 @@
 - Linux Security & Hardening
 - Threat Intelligence & IOC Analysis
 
-## Technical Stack
+## Tools & Technologies
 
-| Domain | Tools |
-|---|---|
-| Security Research | Burp Suite, Linux |
-| Blue Team & Security Engineering | Wazuh, Sysmon, UFW, AIDE |
-| Development | Python, Git |
+<p align="center">
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Wazuh-1677C8?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Sysmon-0078D4?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/UFW-263B50?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/AIDE-263B50?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
 
 ---
 
