@@ -1,9 +1,9 @@
 <div align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD700,50:D4A017,100:071A35&height=120&section=footer&text=&fontSize=50&fontColor=FFFFFF&fontAlignY=65"
-    width="100%"
-    alt="Footer"
-  />
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:071A35,45:D4A017,100:FFD700&height=210&section=header&text=Hello%20World&fontFamily=monospace&fontSize=55&fontColor=071A35&fontAlignY=38&animation=fadeIn"
+  width="100%"
+  alt="Hello World"
+/>
 
 <p align="center">
   <img src="https://img.shields.io/badge/UID-1000-0B4F9C?style=for-the-badge&logo=linux&logoColor=white" />
