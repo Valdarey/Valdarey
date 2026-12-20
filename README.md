@@ -1,5 +1,5 @@
 <div align="center"><img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:071A35,45:0B4F9C,100:00A6FB&height=210&section=header&text=CYBERSECURITY&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=APPLICATION%20SECURITY%20%7C%20DEFENSIVE%20SECURITY&descSize=15&descAlignY=60&animation=fadeIn"
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:071A35,45:0B4F9C,100:00A6FB&height=210&section=header&text=Whoami&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=APPLICATION%20SECURITY%20%7C%20DEFENSIVE%20SECURITY&descSize=15&descAlignY=60&animation=fadeIn"
   width="100%"
   alt="Cybersecurity blue gradient banner"
 />
