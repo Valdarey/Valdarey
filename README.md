@@ -4,6 +4,12 @@
   alt="Cybersecurity blue gradient banner"
 />
 
+<p align="center">
+  <img src="https://img.shields.io/badge/UID-YOUR_UID-0B4F9C?style=for-the-badge&logo=linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/GID-YOUR_GID-0B4F9C?style=for-the-badge&logo=linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/GROUPS-YOUR_GROUPS-0B4F9C?style=for-the-badge&logo=linux&logoColor=white" />
+</p>
+
 <img
   src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=700&size=28&duration=3200&pause=1400&color=58A6FF&center=true&vCenter=true&repeat=true&width=1000&height=75&lines=MEPHISTO+%7C+SECURITY+RESEARCHER;REVALDADAFFA+%7C+SECURITY+ENGINEER"
   alt="Mephisto - Security Researcher / Revaldadaffa - Security Engineer"
