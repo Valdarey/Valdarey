@@ -1,6 +1,6 @@
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:FFF9E8,45:FFF1B8,100:FFE58A&height=210&section=header&text=Hello%20World!!!&fontFamily=monospace&fontSize=55&fontColor=D62828&fontAlignY=38&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:063B2A,45:087A45,100:39D98A&height=210&section=header&text=Hello%20World&fontFamily=monospace&fontSize=55&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn"
     width="100%"
     alt="Hello World"
   />
