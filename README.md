@@ -1,5 +1,5 @@
 <div align="center"><img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:071A35,45:0B4F9C,100:00A6FB&height=210&section=header&text=Whoami&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=&descSize=15&descAlignY=60&animation=fadeIn"
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:071A35,45:0B4F9C,100:00A6FB&height=210&section=header&text=Whoami&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=&descSize=15&descAlignY=60&animation=fadeIn"
   width="100%"
 />
 
@@ -10,7 +10,7 @@
 </p>
 
 <img
-  src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=700&size=49&duration=3200&pause=1400&color=FF3333%2C58A6FF&center=true&vCenter=true&repeat=true&width=1000&height=75&lines=MEPHISTO+%7C+SECURITY+RESEARCHER;REVALDADAFFA+%7C+SECURITY+ENGINEER"
+  src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=700&size=60&duration=3200&pause=1400&color=FF3333%2C58A6FF&center=true&vCenter=true&repeat=true&width=1000&height=75&lines=MEPHISTO+%7C+SECURITY+RESEARCHER;REVALDADAFFA+%7C+SECURITY+ENGINEER"
   alt="Mephisto - Security Researcher / Revaldadaffa - Security Engineer"
 />
 </div>
