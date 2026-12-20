@@ -1,9 +1,14 @@
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=30&pause=1200&color=58A6FF&center=true&vCenter=true&width=1000&height=110&lines=Mephisto+%7C+Security+Researcher;Revaldadaffa+%7C+Security+Engineer"
-    alt="Mephisto - Security Researcher / Revaldadaffa - Security Engineer"
-  />
-</p>
+<div align="center"><img
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:071A35,45:0B4F9C,100:00A6FB&height=210&section=header&text=CYBERSECURITY&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=APPLICATION%20SECURITY%20%7C%20DEFENSIVE%20SECURITY&descSize=15&descAlignY=60&animation=fadeIn"
+  width="100%"
+  alt="Cybersecurity blue gradient banner"
+/>
+
+<img
+  src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=700&size=28&duration=3200&pause=1400&color=58A6FF&center=true&vCenter=true&repeat=true&width=1000&height=75&lines=MEPHISTO+%7C+SECURITY+RESEARCHER;REVALDADAFFA+%7C+SECURITY+ENGINEER"
+  alt="Mephisto - Security Researcher / Revaldadaffa - Security Engineer"
+/>
+</div>
 
 ---
 
