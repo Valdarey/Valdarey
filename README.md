@@ -47,7 +47,7 @@
 
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:00A6FB,50:0B4F9C,100:071A35&height=120&section=footer&text=RESEARCH%20ENGINEER%20DEFEND&fontSize=50&fontColor=FFFFFF&fontAlignY=65"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:00A6FB,50:0B4F9C,100:071A35&height=120&section=footer&text=&fontSize=50&fontColor=FFFFFF&fontAlignY=65"
     width="100%"
     alt="Research | Engineer | Defend"
   />
