@@ -1,8 +1,8 @@
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:071A35,45:0B4F9C,100:00A6FB&height=210&section=header&text=Hello%20World&fontFamily=monospace&fontSize=55&fontColor=FF3333&fontAlignY=38&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD700,50:D4A017,100:071A35&height=120&section=footer&text=&fontSize=50&fontColor=FFFFFF&fontAlignY=65"
     width="100%"
-    alt="Hello World"
+    alt="Footer"
   />
 
 <p align="center">
