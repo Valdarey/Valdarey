@@ -30,5 +30,11 @@
 ---
 
 <div align="center">
-  <sub>Security testing is performed only in authorized environments.</sub>
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:00A6FB,50:0B4F9C,100:071A35&height=120&section=footer&text=RESEARCH%20%E2%80%A2%20ENGINEER%20%E2%80%A2%20DEFEND&fontSize=20&fontColor=FFFFFF&fontAlignY=65"
+    width="100%"
+    alt="Research Engineer Defend"
+  />
+
+  <sub>Responsible Research · Authorized Testing</sub>
 </div>
