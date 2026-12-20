@@ -51,8 +51,8 @@
 
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:00A6FB,50:0B4F9C,100:071A35&height=120&section=footer&text=&fontSize=50&fontColor=FFFFFF&fontAlignY=65"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:FFE58A,50:FFF1B8,100:FFF9E8&height=120&section=footer"
     width="100%"
-    alt="Research | Engineer | Defend"
+    alt="Footer"
   />
 </div>
