@@ -35,6 +35,4 @@
     width="100%"
     alt="Research Engineer Defend"
   />
-
-  <sub>Responsible Research · Authorized Testing</sub>
 </div>
