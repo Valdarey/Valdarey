@@ -27,6 +27,8 @@
 | Blue Team & Security Engineering | Wazuh, Sysmon, UFW, AIDE |
 | Development | Python, Git |
 
-<p align="center">
-  <sub>Responsible security research · Authorized testing only</sub>
-</p>
+---
+
+<div align="center">
+  <sub>Security testing is performed only in authorized environments.</sub>
+</div>
